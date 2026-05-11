@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap:
+https://anhtrinhnguyenthi5-hub.github.io/tokyo-travel-guide/sitemap.xml
